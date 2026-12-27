@@ -89,29 +89,29 @@ handlerCheckData.cantCreateThread=Impossible d'écrire le groupe avec l'ID '%1' 
 handlerCheckData.cantCreateUser=Impossible d'écrire l'utilisateur avec l'ID '%1' dans la base de données !
 
 # bot/handler/handlerEvents.js
-handlerEvents.userBanned=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🚫 Tu es banni. Il fallait réfléchir avant.\n» Raison : %1\n» Heure : %2\n» ID utilisateur : %3
-handlerEvents.threadBanned=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🚫 Ce groupe est banni. Je n'ai rien à ajouter.\n» Raison : %1\n» Heure : %2\n» ID du groupe : %3
-handlerEvents.onlyAdminBox=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 Pour l'instant, seuls les admins du groupe peuvent m'utiliser. Patiente.
-handlerEvents.onlyAdminBot=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 Seul l'admin du bot peut m'utiliser. Ce n'est pas toi.
-handlerEvents.commandNotFound=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n❓ La commande [%1] n'existe pas. Tu l'as inventée ?\n〉 Tape [%2help] et lis la liste.
-handlerEvents.commandNotFound2=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n〉 Un préfixe seul ne veut rien dire. Précise ta commande.\n〉 Créateur : Camille Uchiha
-handlerEvents.commandSyntaxError=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ Ta commande est mal écrite. Un peu de rigueur.\n〉 Tape [%1help %2] pour apprendre à l'utiliser.
-handlerEvents.onlyAdmin=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 La commande "%1" est réservée aux admins du groupe. Inutile d'insister.
-handlerEvents.onlyAdminToUseOnReply=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 Seuls les admins du groupe peuvent répondre à "%1". Laisse-les faire.
-handlerEvents.onlyAdminToUseOnReaction=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 Seuls les admins du groupe peuvent réagir à "%1". Ta réaction ne compte pas.
-handlerEvents.onlyAdminBot2=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 [%1] est réservée à mon admin. Tu n'as pas ce niveau.
-handlerEvents.onlyAdminBot2ToUseOnReply=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 Seul l'admin du bot peut répondre à "%1". Abstiens-toi.
-handlerEvents.onlyAdminBot2ToUseOnReaction=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🔒 Seul l'admin du bot peut réagir à "%1". C'est non.
-handlerEvents.waitingForCommand=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n🕘 Du calme. Attends encore %1s. La patience s'apprend.
-handlerEvents.errorOccurred=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
-handlerEvents.errorOccurred2=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onChat de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
-handlerEvents.errorOccurred3=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onReply de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
-handlerEvents.errorOccurred4=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onReaction de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
-handlerEvents.errorOccurred5=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onEvent de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
-handlerEvents.errorOccurred6=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onEvent de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
-handlerEvents.errorOccurred7=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onAnyEvent de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
-handlerEvents.cannotFindCommandName=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ Aucun nom de commande pour cette réponse. Difficile de deviner.
-handlerEvents.cannotFindCommand=🎀 Mini bot 🎀\n━━━━━━━━━━━━━━━━━━\n⚠️ La commande "%1" liée à cette réponse est introuvable. Vérifie tes fichiers.
+handlerEvents.userBanned=KIYOTAKA \n━━━━━━━━━━━━━━━━━━\n🚫 Tu es banni. Il fallait réfléchir avant.\n» Raison : %1\n» Heure : %2\n» ID utilisateur : %3
+handlerEvents.threadBanned=\n━━━━━━━━━━━━━━━━━━\n🚫 Ce groupe est banni. Je n'ai rien à ajouter.\n» Raison : %1\n» Heure : %2\n» ID du groupe : %3
+handlerEvents.onlyAdminBox=\n━━━━━━━━━━━━━━━━━━\n🔒 Pour l'instant, seuls les admins du groupe peuvent m'utiliser. Patiente.
+handlerEvents.onlyAdminBot=\n━━━━━━━━━━━━━━━━━━\n🔒 Seul l'admin du bot peut m'utiliser. Ce n'est pas toi.
+handlerEvents.commandNotFound=\n━━━━━━━━━━━━━━━━━━\n❓ La commande [%1] n'existe pas. Tu l'as inventée ?\n〉 Tape [%2help] et lis la liste.
+handlerEvents.commandNotFound2=\n━━━━━━━━━━━━━━━━━━\n〉 Un préfixe seul ne veut rien dire. Précise ta commande.\n〉 Créateur : Camille Uchiha
+handlerEvents.commandSyntaxError=\n━━━━━━━━━━━━━━━━━━\n⚠️ Ta commande est mal écrite. Un peu de rigueur.\n〉 Tape [%1help %2] pour apprendre à l'utiliser.
+handlerEvents.onlyAdmin=\n━━━━━━━━━━━━━━━━━━\n🔒 La commande "%1" est réservée aux admins du groupe. Inutile d'insister.
+handlerEvents.onlyAdminToUseOnReply=\n━━━━━━━━━━━━━━━━━━\n🔒 Seuls les admins du groupe peuvent répondre à "%1". Laisse-les faire.
+handlerEvents.onlyAdminToUseOnReaction=\n━━━━━━━━━━━━━━━━━━\n🔒 Seuls les admins du groupe peuvent réagir à "%1". Ta réaction ne compte pas.
+handlerEvents.onlyAdminBot2=\n━━━━━━━━━━━━━━━━━━\n🔒 [%1] est réservée à mon admin. Tu n'as pas ce niveau.
+handlerEvents.onlyAdminBot2ToUseOnReply=\n━━━━━━━━━━━━━━━━━━\n🔒 Seul l'admin du bot peut répondre à "%1". Abstiens-toi.
+handlerEvents.onlyAdminBot2ToUseOnReaction=\n━━━━━━━━━━━━━━━━━━\n🔒 Seul l'admin du bot peut réagir à "%1". C'est non.
+handlerEvents.waitingForCommand=\n━━━━━━━━━━━━━━━━━━\n🕘 Du calme. Attends encore %1s. La patience s'apprend.
+handlerEvents.errorOccurred=\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
+handlerEvents.errorOccurred2=\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onChat de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
+handlerEvents.errorOccurred3=\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onReply de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
+handlerEvents.errorOccurred4=\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onReaction de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
+handlerEvents.errorOccurred5=\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onEvent de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
+handlerEvents.errorOccurred6=\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onEvent de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
+handlerEvents.errorOccurred7=\n━━━━━━━━━━━━━━━━━━\n⚠️ [%1]\nLa partie onAnyEvent de la commande "%2" a échoué. Lis l'erreur avant de te plaindre.\n\n%3
+handlerEvents.cannotFindCommandName=\n━━━━━━━━━━━━━━━━━━\n⚠️ Aucun nom de commande pour cette réponse. Difficile de deviner.
+handlerEvents.cannotFindCommand=\n━━━━━━━━━━━━━━━━━━\n⚠️ La commande "%1" liée à cette réponse est introuvable. Vérifie tes fichiers.
 
 # bot/autoUptime.js
 autoUptime.autoUptimeTurnedOn=Mode AutoUptime activé
@@ -138,13 +138,13 @@ updater.restartToApply=. Redémarrez le bot pour appliquer la nouvelle version
 updater.skipFile=Une nouvelle version du fichier %1 existe, mais vous l'avez ignoré pendant la mise à jour avec le commentaire %2 dans ce fichier
 
 # dashboard/routes/verifyfbid.js
-verifyfbid.sendCode=🎀 Mini bot 🎀\nTon code de vérification :\n%1\nValable %2 minutes. Ne le partage avec personne.
+verifyfbid.sendCode=\nTon code de vérification :\n%1\nValable %2 minutes. Ne le partage avec personne.
 
 # utils.js
-utils.errorOccurred=🎀 Mini bot 🎀\n⚠️ Une erreur est survenue. Analyse-la calmement.\n\n%1
+utils.errorOccurred=\n⚠️ Une erreur est survenue. Analyse-la calmement.\n\n%1
 
 # for command
-command.restartedBot=🎀 Mini bot 🎀\nRedémarrage terminé. Je suis de retour, évidemment.
+command.restartedBot=\nRedémarrage terminé. Je suis de retour, évidemment.
 
 # dashboard/app.js
 app.googleApiRefreshTokenExpired=Le jeton d'actualisation de l'API Google a expiré ou a été révoqué, obtenez-en un nouveau sur https://developers.google.com/oauthplayground/
