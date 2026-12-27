@@ -89,12 +89,12 @@ handlerCheckData.cantCreateThread=Groups with id '%1' cannot be written to the d
 handlerCheckData.cantCreateUser=Users with id '%1' cannot be written to the database!
 
 # bot/handler/handlerEvents.js
-handlerEvents.userBanned=⚡ | MINATO SYSTEM | User banned\n» Reason: %1\n» Time: %2\n» User ID: %3
-handlerEvents.threadBanned=⚡ | MINATO SYSTEM | Group banned\n» Reason: %1\n» Time: %2\n» Thread ID: %3
+handlerEvents.userBanned=✨ | KIYOTAKA SYSTEM | User banned\n» Reason: %1\n» Time: %2\n» User ID: %3
+handlerEvents.threadBanned=⚡ | KIYOTAKA SYSTEM | Group banned\n» Reason: %1\n» Time: %2\n» Thread ID: %3
 handlerEvents.onlyAdminBox=🔒 | Only group administrators can use the bot right now.
 handlerEvents.onlyAdminBot=❌ | Only the bot's administrator can use it.
-handlerEvents.commandNotFound=⚡ | [%1] Command not found\n〉 Use [%2help 📖] to see all available commands\n━━━━━━━━━━━━━━━━━━\n🍥 MINATO BOT
-handlerEvents.commandNotFound2=🍥 | MINATO BOT | SOURCE\n━━━━━━━━━━━━━━━━━━\n〉 Creator: Minato Namikaze\n〉 Keep moving fast ⚡
+handlerEvents.commandNotFound=⚡ | [%1] Command not found\n〉 Use [%2help 📖] to see all available commands\n━━━━━━━━━━━━━━━━━━\n🍥 KIYOTAKA BOT
+handlerEvents.commandNotFound2=✨ | KIYOTAKA BOT | SOURCE\n━━━━━━━━━━━━━━━━━━\n〉 Creator: Minato Namikaze\n〉 Keep moving fast ⚡
 handlerEvents.commandSyntaxError=⚠️ | Incorrect command syntax\n━━━━━━━━━━━━━━━━━━\n〉 Use: [%1help %2]\n〉 Check the command usage guide 📘
 handlerEvents.onlyAdmin=🔒 | Only group administrators can use the command "%1".
 handlerEvents.onlyAdminToUseOnReply=🔒 | Only group administrators can use replies for the command "%1".
@@ -103,13 +103,13 @@ handlerEvents.onlyAdminBot2=⚡ | ADMIN ONLY\n━━━━━━━━━━━�
 handlerEvents.onlyAdminBot2ToUseOnReply=🔒 | Only the bot administrator can use replies for the command "%1".
 handlerEvents.onlyAdminBot2ToUseOnReaction=🔒 | Only the bot administrator can use reactions for the command "%1".
 handlerEvents.waitingForCommand=🕘 | Wait, shinobi... [%1s]\n⚡ Don't rush; speed and timing matter.
-handlerEvents.errorOccurred=⚠️ | MINATO SYSTEM | [%1]\nAn error occurred in the command "%2".\n\n%3
-handlerEvents.errorOccurred2=⚠️ | MINATO SYSTEM | [%1]\nAn error occurred in onChat of the command "%2".\n\n%3
-handlerEvents.errorOccurred3=⚠️ | MINATO SYSTEM | [%1]\nAn error occurred while executing onReply in the command "%2".\n\n%3
-handlerEvents.errorOccurred4=⚠️ | MINATO SYSTEM | [%1]\nAn error occurred while executing onReaction in the command "%2".\n\n%3
-handlerEvents.errorOccurred5=⚠️ | MINATO SYSTEM | [%1]\nAn error occurred in onEvent of the command "%2".\n\n%3
-handlerEvents.errorOccurred6=⚠️ | MINATO SYSTEM | [%1]\nAn error occurred in onEvent of the command "%2".\n\n%3
-handlerEvents.errorOccurred7=⚠️ | MINATO SYSTEM | [%1]\nAn error occurred in onAnyEvent of the command "%2".\n\n%3
+handlerEvents.errorOccurred=⚠️ | KIYOTAKA SYSTEM | [%1]\nAn error occurred in the command "%2".\n\n%3
+handlerEvents.errorOccurred2=⚠️ | KIYOTAKA SYSTEM | [%1]\nAn error occurred in onChat of the command "%2".\n\n%3
+handlerEvents.errorOccurred3=⚠️ | KIYOTAKA SYSTEM | [%1]\nAn error occurred while executing onReply in the command "%2".\n\n%3
+handlerEvents.errorOccurred4=⚠️ | KIYOTAKA SYSTEM | [%1]\nAn error occurred while executing onReaction in the command "%2".\n\n%3
+handlerEvents.errorOccurred5=⚠️ | KIYOTAKA SYSTEM | [%1]\nAn error occurred in onEvent of the command "%2".\n\n%3
+handlerEvents.errorOccurred6=⚠️ | KIYOTAKA SYSTEM | [%1]\nAn error occurred in onEvent of the command "%2".\n\n%3
+handlerEvents.errorOccurred7=⚠️ | KIYOTAKA SYSTEM | [%1]\nAn error occurred in onAnyEvent of the command "%2".\n\n%3
 handlerEvents.cannotFindCommandName=⚠️ | Cannot find the command name for this reply.
 handlerEvents.cannotFindCommand=⚠️ | Cannot find the command "%1" for this reply.
 
