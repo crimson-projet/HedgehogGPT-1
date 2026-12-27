@@ -8,43 +8,24 @@ try {
   fonts = { bold: (t) => t, sansSerif: (t) => t, monospace: (t) => t, fancy: (t) => t };
 }
 
-// Photos de Minato : une seule, choisie au hasard à chaque envoi
-const PHOTOS = [
-  "https://i.ibb.co/60dWkPDS/38d69b144426.jpg",
-  "https://i.ibb.co/6RYyqZzf/ceeb07a68b2a.jpg",
-  "https://i.ibb.co/GvkJwMFd/db4dccc26af4.jpg"
-];
-
-// Decor : Minato Namikaze (l'Éclair Jaune de Konoha) - cadre double ligne
-const SPARK = "⚡ ─── ✦ ─── 🍃 ─── ✦ ─── ⚡";
-const TOP = "╔═══════ ⚡ ═══════ ⚡ ═══════╗";
-const MID = "╠═══════════════════════════╣";
-const BOT = "╚═══════ 🌀 ═══════ 🌀 ═══════╝";
-const QUOTE = "« Je suis l Éclair Jaune de Konoha. »";
-const END = "└────────────────────────";
+const LINE = "──────────────────────";
+const QUOTE = "« Les humains sont des outils. »";
 
 function header(title) {
   return [
-    SPARK,
-    TOP,
-    "║  🟡 " + fonts.bold("MINATO NAMIKAZE") + " ✦ " + fonts.bold("MENU") + " 🔵",
-    MID,
-    "║  " + fonts.bold(title),
-    "║  🍃 " + QUOTE,
-    BOT,
+    "── " + fonts.bold("KIYOTAKA AYANOKOUJI") + " ──",
+    fonts.bold(title),
+    QUOTE,
+    LINE,
     ""
-  ].join("\n") + "\n";
+  ].join("\n");
 }
 
 function footer() {
   return [
     "",
-    SPARK,
-    TOP,
-    "║  ⚡ " + fonts.bold("Hiraishin no Jutsu : Menu") + " ⚡",
-    "║  🎀 " + fonts.bold("Éditeur : Camille Uchiha"),
-    BOT,
-    SPARK
+    LINE,
+    fonts.bold("Édition : Kiyotaka")
   ].join("\n");
 }
 
@@ -53,29 +34,17 @@ function toTitleCase(str) {
   return str.replace(/\w\S*/g, (txt) => txt.charAt(0).toUpperCase() + txt.substr(1).toLowerCase());
 }
 
-// Envoie le texte avec UNE photo de Minato au hasard (texte seul si la photo échoue)
-async function sendWithPhoto(message, body) {
-  const url = PHOTOS[Math.floor(Math.random() * PHOTOS.length)];
-  try {
-    const stream = await global.utils.getStreamFromURL(url);
-    return await message.reply({ body, attachment: stream });
-  } catch (error) {
-    console.error("[help] Photo indisponible :", error.message);
-    return message.reply(body);
-  }
-}
-
 module.exports = {
   config: {
     name: "help",
     aliases: [],
     version: "7.1.0",
     author: "Christus",
-    editor: "Camille Uchiha",
+    editor: "Kiyotaka Edition",
     countDown: 5,
     role: 0,
     description: {
-      fr: "🧰 Affiche la liste des commandes disponibles et leurs détails"
+      fr: "Affiche la liste des commandes disponibles et leurs détails."
     },
     category: "info",
     guide: {
@@ -111,30 +80,30 @@ module.exports = {
 
       const sortedCats = Object.keys(categorized).sort();
 
-      let msg = header("⚡ Techniques disponibles (" + allCommands.length + ")");
+      let msg = header("Commandes disponibles (" + allCommands.length + ")");
 
       for (const cat of sortedCats) {
-        msg += `┌─⟪ ⚡ ${fonts.bold(toTitleCase(cat))} ⟫ ✦ ${categorized[cat].length}\n`;
+        msg += `${fonts.bold(toTitleCase(cat))} (${categorized[cat].length})\n`;
 
         const cmds = categorized[cat].sort();
 
         for (let i = 0; i < cmds.length; i += 3) {
           const line = cmds
             .slice(i, i + 3)
-            .map(c => `➤ ${fonts.sansSerif(c)}`)
+            .map(c => `• ${fonts.sansSerif(c)}`)
             .join("  ");
-          msg += `├ ${line}\n`;
+          msg += `${line}\n`;
         }
 
-        msg += END + "\n\n";
+        msg += "\n";
       }
 
-      msg += `${fonts.bold("🌀 Détails d une technique :")} ${prefix}help <commande>\n`;
-      msg += `${fonts.bold("🌀 Techniques de base :")} ${prefix}help basics\n`;
-      msg += `${fonts.bold("🌀 Recherche :")} ${prefix}help search <mot>`;
+      msg += `${fonts.bold("Détails :")} ${prefix}help <commande>\n`;
+      msg += `${fonts.bold("Base :")} ${prefix}help basics\n`;
+      msg += `${fonts.bold("Recherche :")} ${prefix}help search <mot>`;
       msg += footer();
 
-      return sendWithPhoto(message, msg);
+      return message.reply(msg);
     }
 
     if (arg === "basics") {
@@ -154,31 +123,28 @@ module.exports = {
       }
 
       if (validCommands.length === 0) {
-        return message.reply(fonts.bold("❌ Aucune commande de base disponible pour ton rôle."));
+        return message.reply(fonts.bold("Aucune commande de base disponible pour ton rôle."));
       }
 
-      let msg = header("✅ Techniques de base");
-      msg += "┌─⟪ ⚡ Essentiel ⟫\n";
+      let msg = header("Commandes de base");
 
       for (const cmd of validCommands) {
         const cfg = cmd.config;
         const desc = cfg.description?.fr || "Aucune description";
-        msg += `├ ➤ ${prefix}${cfg.name} ${fonts.bold("➜")} ${desc}\n`;
+        msg += `• ${prefix}${cfg.name} — ${desc}\n`;
       }
 
-      msg += END + "\n\n";
-      msg += `${fonts.bold("🌀 Explore encore plus de techniques !")}\n`;
-      msg += `${fonts.bold("🌀 Voir tout :")} ${prefix}help`;
+      msg += `\n${fonts.bold("Tout afficher :")} ${prefix}help`;
       msg += footer();
 
-      return sendWithPhoto(message, msg);
+      return message.reply(msg);
     }
 
     if (arg === "search" || arg === "find") {
       const searchStr = args[1];
       if (!searchStr) {
         return message.reply(
-          `🔎 Recherche une commande en ajoutant un mot-clé.\n\n${fonts.bold("EXEMPLE :")} ${prefix}help search shop`
+          `Précise un mot-clé.\n${fonts.bold("Exemple :")} ${prefix}help search shop`
         );
       }
 
@@ -195,27 +161,25 @@ module.exports = {
       }
 
       if (results.length === 0) {
-        return sendWithPhoto(message, header("🔎 Résultats (0)") + "❓ Aucun résultat." + footer());
+        return message.reply(header("Résultats (0)") + "Aucun résultat." + footer());
       }
 
       const topResults = results.slice(0, 5);
-      let msg = header(`🔎 Résultats de recherche (${topResults.length})`);
-      msg += "┌─⟪ ⚡ Trouvé ⟫\n";
+      let msg = header(`Résultats (${topResults.length})`);
 
       for (const cmd of topResults) {
         const cfg = cmd.config;
-        const aliasesList = cfg.aliases && cfg.aliases.length > 0 ? `  (alias : ${cfg.aliases.join(", ")})` : "";
-        msg += `├ ➤ ${prefix}${fonts.bold(cfg.name)}${aliasesList}\n`;
-        msg += `│    ${fonts.bold("➜")} ${cfg.description?.fr || "Aucune description"}\n`;
+        const aliasesList = cfg.aliases && cfg.aliases.length > 0 ? ` (alias : ${cfg.aliases.join(", ")})` : "";
+        msg += `• ${prefix}${fonts.bold(cfg.name)}${aliasesList}\n`;
+        msg += `  ${cfg.description?.fr || "Aucune description"}\n`;
       }
 
-      msg += END + "\n";
       msg += footer();
 
-      return sendWithPhoto(message, msg);
+      return message.reply(msg);
     }
 
-    const cmdName = args[0];
+    const cmdName = args[0].toLowerCase();
     let cmd = commands.get(cmdName);
     if (!cmd) {
       const alias = aliases.get(cmdName);
@@ -223,7 +187,7 @@ module.exports = {
     }
 
     if (!cmd) {
-      return message.reply(fonts.bold(`❌ La commande "${cmdName}" n existe pas`));
+      return message.reply(fonts.bold(`La commande "${cmdName}" n'existe pas.`));
     }
 
     const cfg = cmd.config;
@@ -233,25 +197,20 @@ module.exports = {
 
     const roleText = cfg.role == 0 ? "Tous les utilisateurs" : cfg.role == 1 ? "Admins du groupe" : cfg.role == 2 ? "Admin du bot" : "Inconnu";
 
-    const detail = `${SPARK}
-${TOP}
-║  🟡 ${fonts.bold("TECHNIQUE ✦ " + toTitleCase(cfg.name))} 🔵
-${MID}
-║ ❖ Nom : ${fonts.sansSerif(cfg.name)}
-║ ❖ Auteur : ${cfg.author || "Inconnu"}
-║ ❖ Éditeur : ${cfg.editor || "Camille Uchiha"}
-║ ❖ Description : ${cfg.description?.fr || "Aucune"}
-║ ❖ Utilisation : ${fonts.monospace(usage)}
-║ ❖ Catégorie : ${cfg.category || "other"}
-║ ❖ Délai : ${cfg.countDown || 1}s
-║ ❖ Rôle : ${roleText}
-║ ❖ Alias : ${cfg.aliases?.length ? cfg.aliases.join(", ") : "Aucun"}
-${MID}
-║  🍃 ${QUOTE}
-${BOT}
-${SPARK}`;
+    const detail = [
+      header("COMMANDE : " + toTitleCase(cfg.name)),
+      `• Nom : ${fonts.sansSerif(cfg.name)}`,
+      `• Auteur : ${cfg.author || "Inconnu"}`,
+      `• Éditeur : ${cfg.editor || "Kiyotaka Edition"}`,
+      `• Description : ${cfg.description?.fr || "Aucune"}`,
+      `• Utilisation : ${fonts.monospace(usage)}`,
+      `• Catégorie : ${cfg.category || "other"}`,
+      `• Délai : ${cfg.countDown || 1}s`,
+      `• Rôle : ${roleText}`,
+      `• Alias : ${cfg.aliases?.length ? cfg.aliases.join(", ") : "Aucun"}`,
+      footer()
+    ].join("\n");
 
-    return sendWithPhoto(message, detail);
+    return message.reply(detail);
   }
 };
-          
