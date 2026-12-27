@@ -13,90 +13,36 @@ const ayanokojiImages = [
   "https://i.ibb.co/62gvNxG/68a5f7ffe273.jpg"
 ];
 
-// 50 répliques uniques style Kiyotaka Ayanokōji
+// Répliques style Kiyotaka Ayanokoji
 const normalAyanokojiReplies = [
-  "%1. Voici l'information que tu cherches :\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Tu demandes le préfixe, %1 ? Ce n'est pas difficile à retenir.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Les outils sont inutiles si on ne sait pas les utiliser, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Voici les paramètres actuels, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Je ne cherche pas à me faire remarquer, %1. Prends juste ceci :\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Une donnée simple. Mémorise-la, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "%1, la réponse se trouve ici.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Je suppose que tu as besoin de ça, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Rien d'extraordinaire, juste le préfixe, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Ne perds pas de temps inutilement, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Voici ce que le système renvoie pour toi, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "La logique voudrait que tu connaisses déjà ceci, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "%1. Voici le préfixe. Fais-en bon usage.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Un pion utile a besoin d'instructions claires, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Tout ce qui compte, c'est le résultat final, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Tu peux exécuter tes commandes avec ceci, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Je vais te donner cette info une fois, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Regarde attentivement, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "L'efficacité commence par connaître les bases, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "C'est noté juste en dessous, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Il n'y a aucune ambiguïté ici, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "%1, voici la clé d'accès aux fonctions.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Ne sous-estime pas l'importance d'un détail, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "L'information est brute et exacte, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Je réponds uniquement parce que la requête est valide, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Tiens, %1. Essaie de ne pas l'oublier.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Si tu veux utiliser le bot, passe par là, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "C'est une question banale, %1. Voici la réponse.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Peu importe qui je suis, %1. Voici ton préfixe.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Considère ceci comme un rappel nécessaire, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Les règles du système sont simples, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "%1. Accès configuré comme suit :\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Inutile de chercher plus loin, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "L'observation suffit à éviter ce genre de question, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Voici les coordonnées exactes, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Utilise ces préfixes correctement, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Je préfère rester discret, mais voici l'info, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Rappelle-toi de cette configuration, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Tout est sous contrôle, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Je te transmets les données du groupe, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Le système répond normalement, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Ceci devrait suffire à ta requête, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Une erreur d'attention est vite arrivée, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Rien ne sert de se précipiter, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Lis simplement les lignes suivantes, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "%1, voici les préfixes enregistrés.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "La maîtrise commence par la compréhension du préfixe, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Tu n'auras pas besoin de me le redemander, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Voici le résumé des accès, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4.",
-  "Fin de la requête, %1.\n➥ 🌐 Global : %2\n➥ 💬 Ce groupe : %3\nSystème actif : %4."
+  "%1. Donnée extraite :\n• Global : %2\n• Groupe : %3\nSystème : %4.",
+  "Préfixe demandé, %1. Rien de complexe :\n• Global : %2\n• Groupe : %3\nSystème : %4.",
+  "Paramètres actifs, %1 :\n• Global : %2\n• Groupe : %3\nSystème : %4.",
+  "Une vérification basique, %1 :\n• Global : %2\n• Groupe : %3\nSystème : %4.",
+  "Clés d'exécution enregistrées, %1 :\n• Global : %2\n• Groupe : %3\nSystème : %4."
 ];
 
 const spamLevel1Replies = [
-  "%1. Je viens de te donner l'information quelques lignes plus haut.",
-  "Ta capacité de rétention semble limitée, %1. Remonte le fil.",
-  "Répéter la même question n'en changera pas la réponse, %1.",
-  "Une erreur d'inattention, %1 ? Lis ce qui est déjà affiché."
+  "%1. Donnée déjà fournie. Remonte le fil.",
+  "Répéter la requête n'en modifie pas le résultat, %1.",
+  "Défaut d'attention, %1. L'information est déjà affichée."
 ];
 
 const spamLevel2Replies = [
-  "%1, ton comportement devient irrationnel. L'information n'a pas bougé.",
-  "Tu testes ma patience ou tu es réellement incapable de lire un écran, %1 ?",
-  "Si tu continues ainsi, je devrai te classer parmi les éléments inutiles, %1.",
-  "Les personnes incapables de traiter une donnée simple finissent toujours par être éliminées, %1.",
-  "Arrête ce bruit inutile, %1. Tu perds ton temps et celui du groupe.",
-  "Je n'ai pas d'émotions, mais ta répétition est objectivement médiocre, %1."
+  "%1, l'insistance est contre-productive. Le préfixe n'a pas changé.",
+  "Tu testes ma patience ou tu refuses simplement de lire, %1 ?",
+  "Bruit inutile, %1. Arrête."
 ];
 
 const spamLevel4Replies = [
-  "%1. Tu es officiellement une perte de temps. Fin de la transmission.",
-  "La stupidité a ses limites, %1, et tu viens de les franchir.",
-  "Je ne gaspillerai plus une seule ligne de code pour toi, %1.",
-  "Considère-toi comme ignoré, %1. Ton utilité dans ce groupe est nulle."
+  "%1. Perte de temps confirmée. Fin de transmission.",
+  "Aucune réponse supplémentaire ne sera produite pour toi, %1."
 ];
 
 function formatLayout(title, body) {
   return (
-    `╭───〖 ${title} 〗───⬣\n` +
-    `│\n` +
-    body.split('\n').map(line => `│  ${line}`).join('\n') + `\n` +
-    `│\n` +
-    `╰──────────────────⬣`
+    `── ${title} ──\n` +
+    body
   );
 }
 
@@ -104,42 +50,29 @@ module.exports = {
   config: {
     name: "prefix",
     version: "2.9",
-    author: "CRIMSON (Ayanokōji Mode)",
+    author: "CRIMSON",
+    editor: "Kiyotaka Edition",
     countDown: 5,
     role: 0,
-    description: "Changer le préfixe de commande du bot dans votre groupe ou dans tout le système",
+    description: {
+      fr: "Change le préfixe du bot dans le groupe ou sur l'ensemble du système."
+    },
     category: "config",
     guide: {
-      fr: "   {pn} <nouveau préfixe> : change le préfixe dans votre groupe\n"
-        + "   {pn} <nouveau préfixe> -g : change le préfixe dans tout le système (admin bot)\n"
+      fr: "   {pn} <nouveau préfixe> : change le préfixe du groupe\n"
+        + "   {pn} <nouveau préfixe> -g : change le préfixe global (admin bot)\n"
         + "   {pn} reset : réinitialise le préfixe du groupe"
     }
   },
 
   langs: {
-    vi: {
-      reset: "Đã reset prefix của bạn về mặc định: %1",
-      onlyAdmin: "Chỉ admin mới có thể thay đổi prefix hệ thống bot",
-      confirmGlobal: "Vui lòng thả cảm xúc bất kỳ vào tin nhắn này để xác nhận thay đổi prefix của toàn bộ hệ thống bot",
-      confirmThisThread: "Vui lòng thả cảm xúc bất kỳ vào tin nhắn này để xác nhận thay đổi prefix trong nhóm chat của bạn",
-      successGlobal: "Đã thay đổi prefix hệ thống bot thành: %1",
-      successThisThread: "Đã thay đổi prefix trong nhóm chat của bạn thành: %1"
-    },
-    en: {
-      reset: "Your prefix reset to default: %1",
-      onlyAdmin: "Only admin can change prefix of system bot",
-      confirmGlobal: "Please react to this message to confirm change prefix of system bot",
-      confirmThisThread: "Please react to this message to confirm change prefix in your box chat",
-      successGlobal: "Changed prefix of system bot to: %1",
-      successThisThread: "Changed prefix in your box chat to: %1"
-    },
     fr: {
       reset: "Préfixe réinitialisé : %1",
-      onlyAdmin: "Seul un admin bot peut changer le préfixe du système.",
-      confirmGlobal: "Réagissez à ce message pour confirmer le changement global.",
-      confirmThisThread: "Réagissez à ce message pour confirmer le changement dans ce groupe.",
-      successGlobal: "Préfixe système changé en : %1",
-      successThisThread: "Préfixe du groupe changé en : %1"
+      onlyAdmin: "Accès refusé. Réservé aux administrateurs du bot.",
+      confirmGlobal: "Réagir à ce message pour confirmer le changement global.",
+      confirmThisThread: "Réagir à ce message pour confirmer le changement dans ce groupe.",
+      successGlobal: "Préfixe système modifié : %1",
+      successThisThread: "Préfixe du groupe modifié : %1"
     }
   },
 
@@ -168,6 +101,7 @@ module.exports = {
 
     const confirmText = args[1] === "-g" ? getLang("confirmGlobal") : getLang("confirmThisThread");
     return message.reply(formatLayout("CONFIRMATION", confirmText), (err, info) => {
+      if (err || !info?.messageID) return;
       formSet.messageID = info.messageID;
       global.GoatBot.onReaction.set(info.messageID, formSet);
     });
@@ -192,7 +126,7 @@ module.exports = {
       const userId = event.senderID;
       const key = `${event.threadID}_${userId}`;
       const userName = await usersData.getName(userId);
-      const realBotName = global.GoatBot.config.nickNameBot || global.GoatBot.config.nameBot || "AYANOKŌJI BOT";
+      const realBotName = global.GoatBot.config.nickNameBot || global.GoatBot.config.nameBot || "KIYOTAKA BOT";
 
       let userData = spamTracker.get(key) || { count: 0, timer: null };
 
@@ -203,9 +137,8 @@ module.exports = {
       spamTracker.set(key, userData);
 
       let rawReply = "";
-      let title = "KIYOTAKA AYANOKŌJI";
+      let title = "KIYOTAKA";
 
-      // Premier appel : Envoi avec image
       if (userData.count === 1) {
         const randomImgUrl = ayanokojiImages[Math.floor(Math.random() * ayanokojiImages.length)];
         const globalPrefix = global.GoatBot.config.prefix || "/";
@@ -222,18 +155,15 @@ module.exports = {
         return sendResponse(message, formatLayout(title, rawReply), randomImgUrl);
       }
 
-      // En cas de spam (count > 1) : Envoi de texte uniquement sans image
       if (userData.count === 2) {
         const template = spamLevel1Replies[Math.floor(Math.random() * spamLevel1Replies.length)];
         rawReply = template.replace(/%1/g, userName);
         title = "RAPPEL";
-      } 
-      else if (userData.count === 3 || userData.count === 4) {
+      } else if (userData.count === 3 || userData.count === 4) {
         const template = spamLevel2Replies[Math.floor(Math.random() * spamLevel2Replies.length)];
         rawReply = template.replace(/%1/g, userName);
         title = "AVERTISSEMENT";
-      } 
-      else {
+      } else {
         const template = spamLevel4Replies[Math.floor(Math.random() * spamLevel4Replies.length)];
         rawReply = template.replace(/%1/g, userName);
         title = "FIN DE TRANSMISSION";
@@ -253,6 +183,7 @@ async function sendResponse(message, text, imgUrl) {
       method: "GET",
       url: imgUrl,
       responseType: "stream",
+      timeout: 15000,
       headers: {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36"
       }
