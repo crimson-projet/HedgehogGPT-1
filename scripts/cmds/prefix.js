@@ -13,7 +13,6 @@ const ayanokojiImages = [
   "https://i.ibb.co/62gvNxG/68a5f7ffe273.jpg"
 ];
 
-// Répliques style Kiyotaka Ayanokoji
 const normalAyanokojiReplies = [
   "%1. Donnée extraite :\n• Global : %2\n• Groupe : %3\nSystème : %4.",
   "Préfixe demandé, %1. Rien de complexe :\n• Global : %2\n• Groupe : %3\nSystème : %4.",
@@ -40,10 +39,7 @@ const spamLevel4Replies = [
 ];
 
 function formatLayout(title, body) {
-  return (
-    `── ${title} ──\n` +
-    body
-  );
+  return `── ${title} ──\n${body}`;
 }
 
 module.exports = {
@@ -80,7 +76,7 @@ module.exports = {
     if (!args[0])
       return message.SyntaxError();
 
-    if (args[0] === 'reset') {
+    if (args[0] === "reset") {
       await threadsData.set(event.threadID, null, "data.prefix");
       return message.reply(formatLayout("RÉINITIALISATION", getLang("reset", global.GoatBot.config.prefix)));
     }
@@ -113,12 +109,18 @@ module.exports = {
 
     if (setGlobal) {
       global.GoatBot.config.prefix = newPrefix;
-      fs.writeFileSync(global.client.dirConfig, JSON.stringify(global.GoatBot.config, null, 2));
+      if (global.client?.dirConfig) {
+        try {
+          fs.writeFileSync(global.client.dirConfig, JSON.stringify(global.GoatBot.config, null, 2));
+        } catch (e) {
+          console.error("[prefix] Écriture config impossible :", e.message);
+        }
+      }
       return message.reply(formatLayout("SUCCÈS GLOBAL", getLang("successGlobal", newPrefix)));
-    } else {
-      await threadsData.set(event.threadID, newPrefix, "data.prefix");
-      return message.reply(formatLayout("SUCCÈS GROUPE", getLang("successThisThread", newPrefix)));
     }
+
+    await threadsData.set(event.threadID, newPrefix, "data.prefix");
+    return message.reply(formatLayout("SUCCÈS GROUPE", getLang("successThisThread", newPrefix)));
   },
 
   onChat: async function ({ event, message, usersData }) {
@@ -175,9 +177,10 @@ module.exports = {
 };
 
 async function sendResponse(message, text, imgUrl) {
-  const cachePath = path.join(__dirname, "cache", `prefix_${Date.now()}.jpg`);
+  const cacheDir = path.join(__dirname, "cache");
+  const cachePath = path.join(cacheDir, `prefix_${Date.now()}.jpg`);
   try {
-    await fs.ensureDir(path.join(__dirname, "cache"));
+    await fs.ensureDir(cacheDir);
 
     const response = await axios({
       method: "GET",
